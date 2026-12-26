@@ -7,6 +7,7 @@ entry.txt inside the output folder the sandbox provides.
 
 import os
 
+# Final line: 173 characters (limit 180), one line, no trailing newline.
 PREDICTION = "In 2030 my landlord won't raise the rent; he'll just make the smart lock charge $4 every time I come home after midnight and call it 'premium access to your own front door.'"
 
 
